@@ -3,7 +3,7 @@
  ******************************************************************************/
 
 :root {
-  --global-bg-color: #ffffff;
+  --global-bg-color: #fffefc;
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #34302c;
   --global-text-color-light: #79736d;
@@ -11,7 +11,7 @@
   --global-theme-color: #b5470b;
   --global-hover-color: #8a3608;
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #ffffff;
+  --global-footer-bg-color: #fffefc;
   --global-footer-text-color: #79736d;
   --global-footer-link-color: #b5470b;
   --global-distill-app-color: #{$grey-color};
@@ -19,7 +19,7 @@
   --global-card-bg-color: #ffffff;
   --global-badge-bg: #f1eeea;
   --global-badge-text: #4a4541;
-  --global-nav-bg: rgba(255, 255, 255, 0.88);
+  --global-nav-bg: rgba(255, 254, 252, 0.88);
   --global-scrollbar-thumb: #d6d1cb;
   --global-link-underline: rgba(181, 71, 11, 0.32);
 
