@@ -253,7 +253,7 @@ html[data-theme='dark'] .research-card {
 
   .abbr abbr.badge {
     background-color: var(--global-badge-bg) !important;
-    color: var(--global-badge-text);
+    color: var(--global-badge-text) !important; // MDB forces .badge to white
     font-family: $font-mono;
     font-weight: 500;
     font-size: .72rem;
