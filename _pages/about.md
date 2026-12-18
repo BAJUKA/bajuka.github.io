@@ -26,7 +26,7 @@ My research focuses on **building inclusive and robust multimodal systems**: AI 
 </div>
 
 <div class="research-card card-agents" markdown="1">
-**🖱️ Computer-Use Agents.** I created the [CUA-Suite](https://arxiv.org/abs/2603.24440): the [UI-Vision](https://uivision.github.io/) benchmark, the [GroundCUA](https://huggingface.co/datasets/ServiceNow/GroundCUA) dataset (**150k+ downloads**), the [GroundNext](https://huggingface.co/ServiceNow/GroundNext-7B-V0) grounding models, and the [VideoCUA](https://arxiv.org/abs/2603.24440) dataset. I also build environments for enterprise agents ([EnterpriseOps-Gym](https://arxiv.org/abs/2603.13594)), and lately I've been working on **proactive, personalized agents** that learn from a user's own experience.
+**💻 Computer-Use Agents.** I created the [CUA-Suite](https://arxiv.org/abs/2603.24440): the [UI-Vision](https://uivision.github.io/) benchmark, the [GroundCUA](https://huggingface.co/datasets/ServiceNow/GroundCUA) dataset (**150k+ downloads**), the [GroundNext](https://huggingface.co/ServiceNow/GroundNext-7B-V0) grounding models, and the [VideoCUA](https://arxiv.org/abs/2603.24440) dataset. I also build environments for enterprise agents ([EnterpriseOps-Gym](https://arxiv.org/abs/2603.13594)), and lately I've been working on **proactive, personalized agents** that learn from a user's own experience.
 </div>
 
 <div class="research-card card-vlm" markdown="1">
