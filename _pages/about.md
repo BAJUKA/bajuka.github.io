@@ -30,7 +30,7 @@ My research is centered on building AI agents that are **capable**, **proactive*
 </div>
 
 <div class="research-card card-vlm" markdown="1">
-**🔍 Inside Vision-Language Models.** I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens ([LatentLens](https://arxiv.org/abs/2602.00462)) to [finding failure modes with RL](https://arxiv.org/abs/2604.04733) and [improving adversarial robustness](https://aclanthology.org/2024.findings-emnlp.990/), which received an Outstanding Paper award at an ICML 2024 workshop.
+**🔍 Inside Vision-Language Models.** I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens ([LatentLens](https://arxiv.org/abs/2602.00462)) to [finding failure modes with RL](https://arxiv.org/abs/2604.04733).
 </div>
 
 Outside research, I love to cook 🍳 (and [blog](/blog/) about it), and I'm fascinated by history, culture, and archaeology.
