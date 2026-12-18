@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started working as a Software Development Engineer for PPT Mobile Team at Microsoft IDC
+💼 Started as a **Software Development Engineer** on the PowerPoint Mobile team at Microsoft IDC.

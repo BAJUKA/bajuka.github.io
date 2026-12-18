@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Grammar Search for Multi-Agent Systems](https://arxiv.org/abs/2512.14079) got accepted at ACL 2026.
+🎉 [**Grammar Search for Multi-Agent Systems**](https://arxiv.org/abs/2512.14079) accepted to **ACL 2026**!

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received ESP AI Scholarship of 5000 CAD from University of Montreal :)
+✨ Awarded the **ESP AI Scholarship** by the University of Montreal.

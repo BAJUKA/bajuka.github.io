@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started as an Applied Science Intern at [AMLRT Mila](https://mila.quebec/en/industry-services) on the project of diffusion model alignment!
+💼 Started as an **Applied Science Intern** at [AMLRT Mila](https://mila.quebec/en/industry-services), working on diffusion model alignment!

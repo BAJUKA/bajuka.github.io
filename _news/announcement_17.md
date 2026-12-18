@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers accepted to ICML. [UI-Vision: A Desktop-centric GUI Benchmark for Visual Perception and Interaction](https://uivision.github.io/) and [LIVS: A Pluralistic Alignment Dataset for Inclusive Public Spaces](https://mid-space.one/). See you in Vancouver!
+🎉 **Two papers at ICML 2025!** [UI-Vision](https://uivision.github.io/), a desktop-centric GUI benchmark, and [LIVS](https://mid-space.one/), a pluralistic alignment dataset for inclusive public spaces. See you in Vancouver 🇨🇦!

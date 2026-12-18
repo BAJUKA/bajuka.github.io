@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-<!-- A simple inline announcement with Markdown emoji! :sparkles: :smile: -->
-Our paper ["Leveraging Auxiliary Domain Parallel Data in Intermediate Task Fine-tuning for Low-resource Translation"](https://arxiv.org/abs/2306.01382) has been accepted to appear in the PML4DC Workshop at ICLR 2023.
+📄 [**Leveraging Auxiliary Domain Parallel Data in Intermediate Task Fine-tuning for Low-resource Translation**](https://arxiv.org/abs/2306.01382) accepted to the PML4DC Workshop at **ICLR 2023**.

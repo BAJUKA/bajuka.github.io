@@ -8,7 +8,7 @@ layout: default
           <h1 class="post-title">
            <span class="font-weight-bold-custom">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}
           </h1>
-          <p class="desc">{{ page.subtitle }}</p>
+          {%- if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
         </header>
 
         <article>
@@ -36,13 +36,18 @@ layout: default
           </div>
           {%- endif %}
 
-          <div class="clearfix">
+          <div class="clearfix bio">
             {{ content }}
           </div>
 
+          <!-- Contact & social links -->
+          {%- if page.hero_links %}
+            {% include hero_links.html %}
+          {%- endif %}
+
           <!-- News -->
           {% if page.news and site.announcements.enabled -%}
-            <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">News</a></h2>
+            <div class="section-header"><h2>Updates</h2></div>
             {%- include news.html limit=true %}
           {%- endif %}
 
@@ -54,7 +59,10 @@ layout: default
 
           <!-- Selected papers -->
           {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
+            <div class="section-header">
+              <h2>Selected Publications</h2>
+              <a class="view-all" href="{{ '/publications/' | relative_url }}">View all &rarr;</a>
+            </div>
             {%- include selected_papers.html %}
           {%- endif %}
 

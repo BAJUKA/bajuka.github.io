@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I fast-tracked to PhD at Mila and the University of Montreal 🎉
-
+🎓 **Fast-tracked to the PhD** at Mila and the University of Montreal! 🎉

@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-"MID-Space: Aligning Diverse Communities' Needs to Inclusive Public Spaces" got an oral presentation at NeurIPS 2024 [Pluralistic Alignment Workshop](https://pluralistic-alignment.github.io/) and "BigDocs: An Open and Permissively-Licensed Dataset for Training Multimodal Models on Document and Code Tasks" got accepted at [RBFM Workshop](https://asu-apg.github.io/rbfm/) at NeurIPS 2024.
-
+🎤 **MID-Space** selected for an **oral** at the NeurIPS 2024 [Pluralistic Alignment Workshop](https://pluralistic-alignment.github.io/), and **BigDocs** accepted to the [RBFM Workshop](https://asu-apg.github.io/rbfm/) at NeurIPS 2024.

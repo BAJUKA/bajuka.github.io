@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Grounding Computer Use Agents on Human Demonstrations](https://arxiv.org/abs/2511.07332) got accepted at ICLR 2026.
+🎉 [**Grounding Computer Use Agents on Human Demonstrations**](https://arxiv.org/abs/2511.07332) (GroundCUA) accepted to **ICLR 2026**!

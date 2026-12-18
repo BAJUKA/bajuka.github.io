@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I will be in Nashville for CVPR organising the [VLMs-4-All workshop](https://sites.google.com/view/vlms4all/about?authuser=0)!
-
+🎤 Heading to Nashville 🇺🇸 for **CVPR 2025** to co-organize the [**VLMs-4-All workshop**](https://sites.google.com/view/vlms4all/about?authuser=0)!

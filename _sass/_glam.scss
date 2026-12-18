@@ -1,0 +1,291 @@
+/*******************************************************************************
+ * Glam layer: Inter typography, soft purple palette, frosted navbar,
+ * labelled contact row, two-column updates feed.
+ * Loaded last (see assets/css/main.scss), so it overrides the base theme.
+ * Colors come from the CSS variables in _themes.scss (light + dark).
+ ******************************************************************************/
+
+$font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+// ── Typography ─────────────────────────────────────────────────────────────
+
+body {
+  font-family: $font-sans;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--global-text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color .3s ease, color .3s ease;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar, .btn, .badge, .title, button, input {
+  font-family: $font-sans;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--global-heading-color);
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+// Muted body text; bold words jump to the heading color so keywords scan.
+b, strong {
+  color: var(--global-heading-color);
+  font-weight: 600;
+}
+
+a {
+  color: var(--global-theme-color);
+  text-decoration: none;
+  transition: color .2s ease;
+
+  &:hover {
+    color: var(--global-hover-color);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  strong, b { color: inherit; }
+}
+
+::selection {
+  background: var(--global-badge-bg);
+  color: var(--global-badge-text);
+}
+
+// ── Navbar: frosted glass ──────────────────────────────────────────────────
+
+.navbar.navbar-light {
+  background-color: var(--global-nav-bg) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--global-divider-color);
+  box-shadow: none;
+  transition: background-color .3s ease;
+
+  .navbar-brand { color: var(--global-heading-color); }
+
+  .navbar-nav .nav-item .nav-link {
+    font-size: .92rem;
+    font-weight: 500;
+    color: var(--global-text-color);
+
+    &:hover { color: var(--global-theme-color); text-decoration: none; }
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+}
+
+progress::-webkit-progress-value { background-color: var(--global-theme-color); }
+progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
+
+// ── Hero ───────────────────────────────────────────────────────────────────
+
+.post-header .post-title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  color: var(--global-heading-color);
+  margin-bottom: .2rem;
+
+  .font-weight-bold-custom { font-weight: 700; }
+}
+
+.subtitle {
+  font-size: .98rem;
+  color: var(--global-text-color-light);
+  margin: .2rem 0 1.4rem;
+}
+
+.profile img {
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px -12px rgba(60, 30, 110, .35) !important;
+}
+
+.bio p { margin-bottom: .95rem; }
+
+// Labelled contact row (Email · Scholar · Twitter · ...)
+.hero-links {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .75rem;
+  margin: 1.4rem 0 .5rem;
+  font-size: .92rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: .42rem;
+    color: var(--global-text-color);
+    font-weight: 500;
+
+    &:hover { color: var(--global-theme-color); text-decoration: none; }
+
+    i { font-size: 1rem; width: 1.05em; text-align: center; }
+  }
+
+  .sep { color: var(--global-divider-color); user-select: none; }
+}
+
+// ── Research cards ─────────────────────────────────────────────────────────
+
+.research-card {
+  border-left: 3px solid;
+  border-radius: 0 10px 10px 0;
+  padding: .85rem 1.1rem;
+  margin-bottom: .85rem;
+  font-size: .95rem;
+  transition: transform .2s ease, box-shadow .2s ease;
+
+  &:hover {
+    transform: translateX(3px);
+    box-shadow: 0 6px 20px -12px rgba(60, 30, 110, .35);
+  }
+
+  &.card-culture {
+    border-color: #8b5cf6;
+    background-color: rgba(139, 92, 246, .07);
+    p strong:first-child { color: #7c3aed; }
+  }
+
+  &.card-agents {
+    border-color: #4f7cf5;
+    background-color: rgba(79, 124, 245, .07);
+    p strong:first-child { color: #3b63d9; }
+  }
+
+  &.card-vlm {
+    border-color: #0ea5a4;
+    background-color: rgba(14, 165, 164, .07);
+    p strong:first-child { color: #0f8f8e; }
+  }
+
+  p strong:first-child { font-size: 1.02em; }
+}
+
+html[data-theme='dark'] .research-card {
+  &.card-culture { background-color: rgba(167, 139, 250, .09); p strong:first-child { color: #c4b5fd; } }
+  &.card-agents  { background-color: rgba(129, 160, 255, .09); p strong:first-child { color: #a5b8ff; } }
+  &.card-vlm     { background-color: rgba(45, 212, 191, .08);  p strong:first-child { color: #7ee0d2; } }
+}
+
+// ── Section headers ────────────────────────────────────────────────────────
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 2.6rem 0 .9rem;
+
+  h2 { font-size: 1.4rem; margin: 0; }
+
+  .view-all {
+    font-size: .88rem;
+    font-weight: 500;
+    &:hover { text-decoration: none; }
+  }
+}
+
+// ── Updates feed ───────────────────────────────────────────────────────────
+
+.news .news-feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+}
+
+.news .news-item { display: contents; }
+
+.news .news-item > * {
+  padding: .6rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.news .news-item:last-child > * { border-bottom: none; }
+
+.news .news-date {
+  font-family: $font-mono;
+  font-size: .76rem;
+  color: var(--global-text-color-light);
+  padding-top: .78rem;
+  padding-right: 1rem;
+  white-space: nowrap;
+}
+
+.news .news-text { font-size: .93rem; }
+
+// Scrolls in place (about 5 rows visible) instead of pushing the page down.
+.news-scroll {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: .9rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--global-scrollbar-thumb) transparent;
+
+  &::-webkit-scrollbar { width: 8px; }
+  &::-webkit-scrollbar-track { background: transparent; }
+  &::-webkit-scrollbar-thumb {
+    background: var(--global-scrollbar-thumb);
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 576px) {
+  .news .news-feed { grid-template-columns: 1fr; }
+  .news .news-date { padding-bottom: 0; border-bottom: none !important; }
+  .news .news-text { padding-top: .1rem; }
+}
+
+// ── Publications: soft pill badges ─────────────────────────────────────────
+
+.publications ol.bibliography li {
+  border-radius: 12px;
+
+  .abbr abbr.badge {
+    background-color: var(--global-badge-bg) !important;
+    color: var(--global-badge-text);
+    font-family: $font-mono;
+    font-weight: 500;
+    font-size: .72rem;
+    border-radius: 999px;
+    padding: .35em .75em;
+    box-shadow: none;
+
+    a { color: var(--global-badge-text) !important; }
+  }
+
+  .title { color: var(--global-heading-color); font-weight: 600; }
+
+  .links .btn {
+    font-family: $font-mono;
+    font-size: .72rem;
+    text-transform: lowercase;
+    border-radius: 999px;
+    border-color: var(--global-divider-color);
+    color: var(--global-text-color);
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+      background: transparent;
+    }
+  }
+}
+
+// ── Footer ─────────────────────────────────────────────────────────────────
+
+footer.fixed-bottom,
+footer.sticky-bottom {
+  border-top: 1px solid var(--global-divider-color);
+  font-size: .8rem;
+}

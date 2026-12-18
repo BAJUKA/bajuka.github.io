@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received the Mila EDI in research scholarship of 8000 CAD for my research on cultural understanding in AI systems!
+✨ Awarded the **Mila EDI in Research Scholarship** for my research on cultural understanding in AI systems!

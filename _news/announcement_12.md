@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers accepted at EMNLP!! ["Benchmarking Vision Language Models for Cultural Understanding"](https://arxiv.org/abs/2407.10920) got accepted to Main and ["Improving Adversarial Robustness in Vision-Language Models with Architecture and Prompt Design"](https://aclanthology.org/2024.findings-emnlp.990.pdf) got accepted to Findings. See you in Miami :)
-
+🎉 **Two papers at EMNLP 2024!** [Benchmarking Vision Language Models for Cultural Understanding](https://arxiv.org/abs/2407.10920) (Main) and [Improving Adversarial Robustness in Vision-Language Models with Architecture and Prompt Design](https://aclanthology.org/2024.findings-emnlp.990.pdf) (Findings). See you in Miami 🇺🇸!

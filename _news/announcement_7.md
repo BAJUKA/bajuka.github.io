@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received UdeM Excellence Scholarship of 3100 CAD from University of Montreal :)
+✨ Awarded the **UdeM Excellence Scholarship** by the University of Montreal.

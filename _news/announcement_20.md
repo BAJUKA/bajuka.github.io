@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[CulturalFrames](https://culturalframes.github.io/) has been accepted to Findings of EMNLP 2025!
-
+🎉 [**CulturalFrames**](https://culturalframes.github.io/) accepted to **Findings of EMNLP 2025**!

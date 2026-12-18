@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper "CulturalVQA: Benchmarking Vision Language Models for Cultural Knowledge" got accepted at [Computer Vision in the Wild](https://computer-vision-in-the-wild.github.io/cvpr-2024/) workshop at CVPR. 
-
+📄 **CulturalVQA: Benchmarking Vision Language Models for Cultural Knowledge** accepted to the [Computer Vision in the Wild](https://computer-vision-in-the-wild.github.io/cvpr-2024/) workshop at **CVPR 2024**.

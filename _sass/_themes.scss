@@ -3,19 +3,24 @@
  ******************************************************************************/
 
 :root {
-  --global-bg-color: #{$white-color};
+  --global-bg-color: #faf8fc;
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
+  --global-text-color: #5a5566;
+  --global-text-color-light: #837c91;
+  --global-heading-color: #1c1823;
+  --global-theme-color: #6d43b8;
+  --global-hover-color: #4e2e8a;
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-dark};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
+  --global-footer-bg-color: #faf8fc;
+  --global-footer-text-color: #837c91;
+  --global-footer-link-color: #6d43b8;
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0,0,0,.1);
-  --global-card-bg-color: #{$white-color};
+  --global-divider-color: #e2dced;
+  --global-card-bg-color: #ffffff;
+  --global-badge-bg: #f1ebfa;
+  --global-badge-text: #5c37a0;
+  --global-nav-bg: rgba(250, 248, 252, 0.88);
+  --global-scrollbar-thumb: #cdc4da;
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
@@ -48,19 +53,24 @@
 }
 
 html[data-theme='dark'] {
-  --global-bg-color: #{$grey-color-dark};
+  --global-bg-color: #16131c;
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color-light};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
+  --global-text-color: #b3aac2;
+  --global-text-color-light: #8e85a0;
+  --global-heading-color: #f1ecf7;
+  --global-theme-color: #c2a5f0;
+  --global-hover-color: #dcc9ff;
+  --global-hover-text-color: #16131c;
+  --global-footer-bg-color: #16131c;
+  --global-footer-text-color: #8e85a0;
+  --global-footer-link-color: #c2a5f0;
   --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
+  --global-divider-color: #352d44;
+  --global-card-bg-color: #211c2b;
+  --global-badge-bg: #2b2238;
+  --global-badge-text: #c7aef5;
+  --global-nav-bg: rgba(22, 19, 28, 0.88);
+  --global-scrollbar-thumb: #443b55;
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;

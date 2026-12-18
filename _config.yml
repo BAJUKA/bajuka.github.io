@@ -8,11 +8,11 @@ middle_name:
 last_name: Nayak
 email: shravannayak.p@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Shravan Nayak is a PhD student at Mila and the University of Montreal working on culturally-aware, robust multimodal AI and computer-use agents.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: Shravan Nayak, Mila, multimodal, vision-language models, computer-use agents, cultural AI  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: :)  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -104,6 +104,8 @@ facebook_id: # your facebook id
 youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 discord_id: # your discord id (18-digit unique numerical identifier)
 
+cv_pdf: CV.pdf # file in assets/pdf/, linked from the navbar and the contact row
+
 contact_note: >
   Feel free to email me any queries.
 
@@ -177,8 +179,8 @@ collections:
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  scrollable: true # shows the feed in a scroll box (~5 rows visible)
+  limit: # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: true

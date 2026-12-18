@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started as a Research Intern at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/).
+💼 Started as a **Research Intern** at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/), working on proactive, personalized agents.
