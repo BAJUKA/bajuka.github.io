@@ -1,0 +1,19 @@
+{%- comment -%}
+  Renders a list from _data/experience.yml in the same date | text grid as the updates feed.
+  Usage: {% include timeline.html items=site.data.experience.experience %}
+{%- endcomment -%}
+<ul class="timeline">
+  {%- for item in include.items %}
+  <li class="timeline-item">
+    <span class="timeline-date">{{ item.dates }}</span>
+    <div class="timeline-text">
+      <div class="timeline-head">
+        {%- if item.url %}<a class="timeline-org" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.org }}</a>{% else %}<span class="timeline-org">{{ item.org }}</span>{% endif -%}
+        {%- if item.place %}<span class="timeline-place">{{ item.place }}</span>{% endif -%}
+      </div>
+      <div class="timeline-role">{{ item.role }}</div>
+      {%- if item.note %}<div class="timeline-note">{{ item.note }}</div>{% endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>

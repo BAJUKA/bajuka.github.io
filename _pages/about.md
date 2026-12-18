@@ -15,6 +15,7 @@ latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 hero_links: true  # labelled contact row (Email · Scholar · ...) under the bio
+timeline: true  # Experience & Education from _data/experience.yml
 ---
 
 Hi! I'm Shravan, a PhD student in computer science at [**Mila**](https://mila.quebec/en/) and the [**University of Montreal**](https://www.umontreal.ca/en/), advised by [Prof. Aishwarya Agrawal](https://www.iro.umontreal.ca/~agrawal/). Previously, I was a Research Intern at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) and a Visiting Researcher at [ServiceNow Research](https://www.servicenow.com/research/).

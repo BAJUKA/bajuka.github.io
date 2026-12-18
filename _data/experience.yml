@@ -1,0 +1,38 @@
+# Shown on the homepage under "Experience" and "Education" (newest first).
+# Fields: org, url, role, dates, place (optional), note (optional, one short line)
+
+experience:
+  - org: Microsoft Research, AI Frontiers
+    url: https://www.microsoft.com/en-us/research/lab/ai-frontiers/
+    role: Research Intern
+    dates: Jun – Aug 2026
+    place: Redmond, WA
+    note: Proactive, personalized agents that learn from a user's own screen.
+  - org: ServiceNow Research
+    url: https://www.servicenow.com/research/
+    role: Visiting Researcher
+    dates: 2024 – 2026
+    place: Montreal
+    note: "Computer-use agents: UI-Vision, GroundCUA, VideoCUA, EnterpriseOps-Gym."
+  - org: AMLRT, Mila
+    url: https://mila.quebec/en/industry-services
+    role: Applied Science Intern
+    dates: 2024 – 2025
+    place: Montreal
+    note: Pluralistic preference data and DPO for steering text-to-image models.
+  - org: Microsoft
+    url: https://www.microsoft.com/
+    role: Software Engineer II, PowerPoint Mobile
+    dates: 2021 – 2023
+    place: Hyderabad
+
+education:
+  - org: Mila & University of Montreal
+    url: https://mila.quebec/en/
+    role: PhD in Computer Science, advised by Prof. Aishwarya Agrawal
+    dates: 2023 – present
+    note: Fast-tracked from the MSc in 2025.
+  - org: IIT (BHU) Varanasi
+    url: https://iitbhu.ac.in/
+    role: B.Tech in Electronics Engineering
+    dates: 2017 – 2021

@@ -8,12 +8,12 @@
   --global-text-color: #34302c;
   --global-text-color-light: #79736d;
   --global-heading-color: #161412;
-  --global-theme-color: #1c6b47;
-  --global-hover-color: #13513a;
+  --global-theme-color: #b5470b;
+  --global-hover-color: #8a3608;
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #fdfcfa;
   --global-footer-text-color: #79736d;
-  --global-footer-link-color: #1c6b47;
+  --global-footer-link-color: #b5470b;
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: #e9e5e0;
   --global-card-bg-color: #ffffff;
@@ -21,7 +21,7 @@
   --global-badge-text: #4a4541;
   --global-nav-bg: rgba(253, 252, 250, 0.88);
   --global-scrollbar-thumb: #d6d1cb;
-  --global-link-underline: rgba(28, 107, 71, 0.35);
+  --global-link-underline: rgba(181, 71, 11, 0.32);
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
@@ -59,12 +59,12 @@ html[data-theme='dark'] {
   --global-text-color: #cdc8c2;
   --global-text-color-light: #8f8982;
   --global-heading-color: #f5f2ee;
-  --global-theme-color: #7cc9a0;
-  --global-hover-color: #a3dcbd;
+  --global-theme-color: #f0a070;
+  --global-hover-color: #f7c4a0;
   --global-hover-text-color: #171615;
   --global-footer-bg-color: #171615;
   --global-footer-text-color: #8f8982;
-  --global-footer-link-color: #7cc9a0;
+  --global-footer-link-color: #f0a070;
   --global-distill-app-color: #{$grey-color-light};
   --global-divider-color: #2f2d2a;
   --global-card-bg-color: #1f1e1c;
@@ -72,7 +72,7 @@ html[data-theme='dark'] {
   --global-badge-text: #d6d1cb;
   --global-nav-bg: rgba(23, 22, 21, 0.88);
   --global-scrollbar-thumb: #3d3a36;
-  --global-link-underline: rgba(124, 201, 160, 0.4);
+  --global-link-underline: rgba(240, 160, 112, 0.4);
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
