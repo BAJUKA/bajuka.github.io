@@ -26,11 +26,11 @@ My research is centered on building AI agents that are **capable**, **proactive*
 </div>
 
 <div class="research-card card-culture" markdown="1">
-**🌍 Culture & Pluralistic Alignment.** I study how well models understand different cultures ([CulturalVQA](https://culturalvqa.org/), [CulturalFrames](https://culturalframes.github.io/)), how to align them with diverse communities ([LIVS](https://arxiv.org/abs/2503.01894)), and how their values shift during post-training ([Value Drifts](https://arxiv.org/abs/2510.26707)). I also organised the [VLMs-4-All](https://sites.google.com/view/vlms4all/about?authuser=0) and [MAPS](https://sites.google.com/view/maps-cvpr/) workshops at CVPR.
+**🌍 Culture & Pluralistic Alignment.** I study how well models understand different cultures ([CulturalVQA](https://culturalvqa.org/), [CulturalFrames](https://culturalframes.github.io/)), how to align them with diverse communities ([LIVS](https://arxiv.org/abs/2503.01894)), and how their values shift during post-training ([Value Drifts](https://arxiv.org/abs/2510.26707)). I also organised the [VLMs-4-All](https://sites.google.com/view/vlms4all/about?authuser=0) and [MAPS](https://sites.google.com/view/maps-cvpr/) workshops at CVPR 2025 and 2026, bringing together researchers working on culturally inclusive AI.
 </div>
 
 <div class="research-card card-vlm" markdown="1">
-**🔍 Inside Vision-Language Models.** I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens ([LatentLens](https://arxiv.org/abs/2602.00462)) to [finding failure modes with RL](https://arxiv.org/abs/2604.04733) and [improving adversarial robustness](https://aclanthology.org/2024.findings-emnlp.990/).
+**🔍 Inside Vision-Language Models.** I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens ([LatentLens](https://arxiv.org/abs/2602.00462)) to [finding failure modes with RL](https://arxiv.org/abs/2604.04733) and [improving adversarial robustness](https://aclanthology.org/2024.findings-emnlp.990/), which received an Outstanding Paper award at an ICML 2024 workshop.
 </div>
 
 Outside research, I love to cook 🍳 (and [blog](/blog/) about it), and I'm fascinated by history, culture, and archaeology.
