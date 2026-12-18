@@ -40,13 +40,27 @@ b, strong {
 a {
   color: var(--global-theme-color);
   text-decoration: none;
-  transition: color .2s ease;
+  transition: color .2s ease, text-decoration-color .2s ease;
 
   &:hover {
     color: var(--global-hover-color);
     text-decoration: underline;
     text-underline-offset: 3px;
   }
+}
+
+// Links inside prose get a soft underline, so the single accent color
+// also signals "clickable" without needing more color on the page.
+.bio a, .news-text a, .post-description a {
+  text-decoration: underline;
+  text-decoration-color: var(--global-link-underline);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+
+  &:hover { text-decoration-color: currentColor; }
+}
+
+a {
 
   strong, b { color: inherit; }
 }
@@ -73,12 +87,17 @@ a {
     font-weight: 500;
     color: var(--global-text-color);
 
-    &:hover { color: var(--global-theme-color); text-decoration: none; }
+    &:hover { color: var(--global-heading-color); text-decoration: none; }
   }
 
+  // Active page: dark text with a thin accent underline
   .navbar-nav .nav-item.active > .nav-link {
-    color: var(--global-theme-color);
+    color: var(--global-heading-color);
     font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--global-theme-color);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
   }
 }
 
@@ -94,7 +113,7 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
   color: var(--global-heading-color);
   margin-bottom: .2rem;
 
-  .font-weight-bold-custom { font-weight: 700; }
+  span.font-weight-bold-custom { font-weight: 700; color: var(--global-heading-color); }
 }
 
 .subtitle {
@@ -105,7 +124,7 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
 
 .profile img {
   border-radius: 14px !important;
-  box-shadow: 0 10px 30px -12px rgba(60, 30, 110, .35) !important;
+  box-shadow: 0 10px 30px -14px rgba(30, 25, 20, .35) !important;
 }
 
 .bio p { margin-bottom: .95rem; }
@@ -127,9 +146,9 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
     color: var(--global-text-color);
     font-weight: 500;
 
-    &:hover { color: var(--global-theme-color); text-decoration: none; }
+    &:hover { color: var(--global-heading-color); text-decoration: none; i { color: var(--global-theme-color); } }
 
-    i { font-size: 1rem; width: 1.05em; text-align: center; }
+    i { color: var(--global-text-color-light); transition: color .2s ease; font-size: 1rem; width: 1.05em; text-align: center; }
   }
 
   .sep { color: var(--global-divider-color); user-select: none; }
@@ -138,43 +157,22 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
 // ── Research cards ─────────────────────────────────────────────────────────
 
 .research-card {
-  border-left: 3px solid;
-  border-radius: 0 10px 10px 0;
-  padding: .85rem 1.1rem;
-  margin-bottom: .85rem;
-  font-size: .95rem;
-  transition: transform .2s ease, box-shadow .2s ease;
+  border-left: 2px solid var(--global-divider-color);
+  border-radius: 0;
+  background: transparent;
+  padding: .2rem 0 .2rem 1.1rem;
+  margin: 0 0 1.1rem;
+  font-size: .97rem;
 
-  &:hover {
-    transform: translateX(3px);
-    box-shadow: 0 6px 20px -12px rgba(60, 30, 110, .35);
+  p:last-child { margin-bottom: 0; }
+  p strong:first-child { color: var(--global-heading-color); font-weight: 600; }
+
+  // Override the per-area colors from _layout.scss
+  &.card-culture, &.card-agents, &.card-vlm {
+    border-color: var(--global-divider-color);
+    background-color: transparent;
+    p strong:first-child { color: var(--global-heading-color); }
   }
-
-  &.card-culture {
-    border-color: #8b5cf6;
-    background-color: rgba(139, 92, 246, .07);
-    p strong:first-child { color: #7c3aed; }
-  }
-
-  &.card-agents {
-    border-color: #4f7cf5;
-    background-color: rgba(79, 124, 245, .07);
-    p strong:first-child { color: #3b63d9; }
-  }
-
-  &.card-vlm {
-    border-color: #0ea5a4;
-    background-color: rgba(14, 165, 164, .07);
-    p strong:first-child { color: #0f8f8e; }
-  }
-
-  p strong:first-child { font-size: 1.02em; }
-}
-
-html[data-theme='dark'] .research-card {
-  &.card-culture { background-color: rgba(167, 139, 250, .09); p strong:first-child { color: #c4b5fd; } }
-  &.card-agents  { background-color: rgba(129, 160, 255, .09); p strong:first-child { color: #a5b8ff; } }
-  &.card-vlm     { background-color: rgba(45, 212, 191, .08);  p strong:first-child { color: #7ee0d2; } }
 }
 
 // ── Section headers ────────────────────────────────────────────────────────
