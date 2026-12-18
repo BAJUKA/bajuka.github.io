@@ -19,18 +19,18 @@ hero_links: true  # labelled contact row (Email · Scholar · ...) under the bio
 
 Hi! I'm Shravan, a PhD student in computer science at [**Mila**](https://mila.quebec/en/) and the [**University of Montreal**](https://www.umontreal.ca/en/), advised by [Prof. Aishwarya Agrawal](https://www.iro.umontreal.ca/~agrawal/). Previously, I was a Research Intern at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) and a Visiting Researcher at [ServiceNow Research](https://www.servicenow.com/research/).
 
-My research is centered on building **context-aware AI agents** that can act on people's behalf. I study what agents need to understand to do this well: **the task and environment** in front of them, **the user** they are helping, and **the cultural context** they operate in. A common thread in my work is turning what models get wrong into benchmarks, datasets, and training signals that help fix it. This has led to three directions:
+My research is centered on building **AI agents that can act on people's behalf**. I study what agents need to understand to do this well: **the task and environment** in front of them, **the user** they are helping, and **the socio-cultural context** they operate in. A common thread in my work is turning what models get wrong into benchmarks, datasets, and training signals that help fix it. This has led to three directions:
 
 <div class="research-card card-agents" markdown="1">
 **💻 Computer-Use Agents.** I built the [CUA-Suite](https://arxiv.org/abs/2603.24440), which includes the [UI-Vision](https://uivision.github.io/) benchmark, the [GroundCUA](https://huggingface.co/datasets/ServiceNow/GroundCUA) dataset, the [GroundNext](https://huggingface.co/ServiceNow/GroundNext-7B-V0) models, and [VideoCUA](https://arxiv.org/abs/2603.24440), downloaded over 500k times. I also co-led [EnterpriseOps-Gym](https://arxiv.org/abs/2603.13594), and I'm now working on proactive agents that learn from how a person uses their computer.
 </div>
 
 <div class="research-card card-culture" markdown="1">
-**🌍 Culture & Alignment.** I study how well models understand different cultures ([CulturalVQA](https://culturalvqa.org/), [CulturalFrames](https://culturalframes.github.io/)), how to align them with diverse communities ([LIVS](https://arxiv.org/abs/2503.01894)), and how their values shift during post-training ([Value Drifts](https://arxiv.org/abs/2510.26707)). I also co-organize the [VLMs-4-All](https://sites.google.com/view/vlms4all/about?authuser=0) and [MAPS](https://sites.google.com/view/maps-cvpr/) workshops at CVPR.
+**🌍 Culture & Pluralistic Alignment.** I study how well models understand different cultures ([CulturalVQA](https://culturalvqa.org/), [CulturalFrames](https://culturalframes.github.io/)), how to align them with diverse communities ([LIVS](https://arxiv.org/abs/2503.01894)), and how their values shift during post-training ([Value Drifts](https://arxiv.org/abs/2510.26707)). I also co-organize the [VLMs-4-All](https://sites.google.com/view/vlms4all/about?authuser=0) and [MAPS](https://sites.google.com/view/maps-cvpr/) workshops at CVPR.
 </div>
 
 <div class="research-card card-vlm" markdown="1">
-**🔍 Understanding & Improving VLMs.** I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens ([LatentLens](https://arxiv.org/abs/2602.00462)) to [finding failure modes with RL](https://arxiv.org/abs/2604.04733) and [improving adversarial robustness](https://aclanthology.org/2024.findings-emnlp.990/).
+**🔍 Inside Vision-Language Models.** I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens ([LatentLens](https://arxiv.org/abs/2602.00462)) to [finding failure modes with RL](https://arxiv.org/abs/2604.04733) and [improving adversarial robustness](https://aclanthology.org/2024.findings-emnlp.990/).
 </div>
 
 Outside research, I love to cook 🍳 (and [blog](/blog/) about it), and I'm fascinated by history, culture, and archaeology.
