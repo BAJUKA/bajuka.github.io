@@ -19,14 +19,14 @@ hero_links: true  # labelled contact row (Email · Scholar · ...) under the bio
 
 Hi! I'm Shravan, a PhD student in computer science at [**Mila**](https://mila.quebec/en/) and the [**University of Montreal**](https://www.umontreal.ca/en/), advised by [Prof. Aishwarya Agrawal](https://www.iro.umontreal.ca/~agrawal/). Previously, I was a Research Intern at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) and a Visiting Researcher at [ServiceNow Research](https://www.servicenow.com/research/).
 
-My research focuses on **building inclusive and robust multimodal systems**: AI that **understands diverse cultures**, **acts reliably** on our computers, and whose inner workings we can **interpret and improve**. My work currently spans three areas:
-
-<div class="research-card card-culture" markdown="1">
-**🌍 Culture & Alignment.** How can AI recognize and adapt to diverse cultural perspectives? I benchmark cultural understanding in VLMs ([CulturalVQA](https://culturalvqa.org/)) and text-to-image models ([CulturalFrames](https://culturalframes.github.io/)), study pluralistic alignment in T2I models ([LIVS](https://arxiv.org/abs/2503.01894)), and trace how values shift during LLM post-training ([Value Drifts](https://arxiv.org/abs/2510.26707)).
-</div>
+My research focuses on **building inclusive and robust multimodal systems**: AI that **acts reliably** on our computers, **understands diverse cultures**, and whose inner workings we can **interpret and improve**. My work currently spans three areas:
 
 <div class="research-card card-agents" markdown="1">
 **💻 Computer-Use Agents.** I created the [CUA-Suite](https://arxiv.org/abs/2603.24440): the [UI-Vision](https://uivision.github.io/) benchmark, the [GroundCUA](https://huggingface.co/datasets/ServiceNow/GroundCUA) dataset (**150k+ downloads**), the [GroundNext](https://huggingface.co/ServiceNow/GroundNext-7B-V0) grounding models, and the [VideoCUA](https://arxiv.org/abs/2603.24440) dataset. I also build environments for enterprise agents ([EnterpriseOps-Gym](https://arxiv.org/abs/2603.13594)), and lately I've been working on **proactive, personalized agents** that learn from a user's own experience.
+</div>
+
+<div class="research-card card-culture" markdown="1">
+**🌍 Culture & Alignment.** How can AI recognize and adapt to diverse cultural perspectives? I benchmark cultural understanding in VLMs ([CulturalVQA](https://culturalvqa.org/)) and text-to-image models ([CulturalFrames](https://culturalframes.github.io/)), study pluralistic alignment in T2I models ([LIVS](https://arxiv.org/abs/2503.01894)), and trace how values shift during LLM post-training ([Value Drifts](https://arxiv.org/abs/2510.26707)).
 </div>
 
 <div class="research-card card-vlm" markdown="1">
