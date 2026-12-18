@@ -51,14 +51,6 @@ layout: default
             {%- include news.html limit=true %}
           {%- endif %}
 
-          <!-- Experience & Education -->
-          {% if page.timeline and site.data.experience -%}
-            <div class="section-header"><h2>Experience</h2></div>
-            {% include timeline.html items=site.data.experience.experience %}
-            <div class="section-header"><h2>Education</h2></div>
-            {% include timeline.html items=site.data.experience.education %}
-          {%- endif %}
-
           <!-- Latest posts -->
           {% if page.latest_posts -%}
             <h2><a href="{{ '/blog/' | relative_url }}" style="color: inherit;">latest posts</a></h2>

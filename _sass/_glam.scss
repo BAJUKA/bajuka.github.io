@@ -199,7 +199,7 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: 8.25rem 1fr;
+  grid-template-columns: 6.5rem 1fr;
 }
 
 .news .news-item { display: contents; }
@@ -242,68 +242,6 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
   .news .news-feed { grid-template-columns: 1fr; }
   .news .news-date { padding-bottom: 0; border-bottom: none !important; }
   .news .news-text { padding-top: .1rem; }
-}
-
-// ── Experience & Education timeline (same grid as the updates feed) ──────
-
-.timeline {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: 8.25rem 1fr;
-}
-
-.timeline-item { display: contents; }
-
-.timeline-item > * {
-  padding: .7rem 0;
-  border-bottom: 1px solid var(--global-divider-color);
-}
-
-.timeline-item:last-child > * { border-bottom: none; }
-
-.timeline-date {
-  font-family: $font-mono;
-  font-size: .76rem;
-  color: var(--global-text-color-light);
-  padding-top: .9rem;
-  padding-right: 1rem;
-  white-space: nowrap;
-}
-
-.timeline-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0 1rem;
-}
-
-.timeline-org {
-  font-weight: 600;
-  color: var(--global-heading-color);
-}
-
-a.timeline-org:hover { color: var(--global-theme-color); text-decoration: none; }
-
-.timeline-place {
-  font-size: .8rem;
-  color: var(--global-text-color-light);
-}
-
-.timeline-role { font-size: .93rem; }
-
-.timeline-note {
-  font-size: .87rem;
-  color: var(--global-text-color-light);
-  margin-top: .1rem;
-}
-
-@media (max-width: 576px) {
-  .timeline { grid-template-columns: 1fr; }
-  .timeline-date { padding-bottom: 0; border-bottom: none !important; }
-  .timeline-text { padding-top: .1rem; }
 }
 
 // ── Publications: soft pill badges ─────────────────────────────────────────
