@@ -17,7 +17,7 @@ social: false  # includes social icons at the bottom of the page
 hero_links: true  # labelled contact row (Email · Scholar · ...) under the bio
 ---
 
-Hi! I'm Shravan, a PhD student in computer science at [Mila](https://mila.quebec/en/) and the [University of Montreal](https://www.umontreal.ca/en/), advised by [Prof. Aishwarya Agrawal](https://www.iro.umontreal.ca/~agrawal/). My research is funded by the [NSERC Canada Graduate Research Scholarship – Doctoral (CGRS-D)](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program). Previously, I was a Research Intern at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) and a Visiting Researcher at [ServiceNow Research](https://www.servicenow.com/research/).
+Hi! I'm Shravan, a PhD student in computer science at **Mila** and the **University of Montreal**, advised by **Prof. Aishwarya Agrawal**. My research is funded by the **NSERC Canada Graduate Research Scholarship – Doctoral (CGRS-D)**. Previously, I was a Research Intern at **Microsoft Research AI Frontiers** and a Visiting Researcher at **ServiceNow Research**.
 
 My research is centered on building **AI agents that can act on people's behalf**. I study what agents need to understand to do this well: **the task and environment** in front of them, **the user** they are helping, and **the socio-cultural context** they operate in. A common thread in my work is turning what models get wrong into benchmarks, datasets, and training signals that help fix it. This has led to three directions:
 
