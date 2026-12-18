@@ -6,14 +6,12 @@ description:
 nav: true
 nav_order: 1
 topics:
-  - slug: culture-alignment
-    name: Culture &amp; Alignment
   - slug: agents
-    name: Agents
-  - slug: interpretability
-    name: Interpretability
-  - slug: safety
-    name: AI Safety &amp; Robustness
+    name: Computer-Use Agents
+  - slug: culture-alignment
+    name: Culture &amp; Pluralistic Alignment
+  - slug: vlm
+    name: Vision-Language Models
   - slug: multilinguality
     name: Multilinguality &amp; Translation
 ---
