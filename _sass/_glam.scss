@@ -129,6 +129,18 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
 
 .bio p { margin-bottom: .95rem; }
 
+// Intro paragraph (affiliations, advisor, funding): links stay in the text
+// color with a faint underline, and only turn orange on hover.
+.bio > p:first-child a {
+  color: inherit;
+  text-decoration-color: var(--global-divider-color);
+
+  &:hover {
+    color: var(--global-theme-color);
+    text-decoration-color: currentColor;
+  }
+}
+
 // Labelled contact row (Email · Scholar · Twitter · ...)
 .hero-links {
   clear: both;
