@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 [**CultureScore**](https://arxiv.org/abs/2606.07311), on cultural faithfulness in video generation, accepted to **EMNLP 2026**!
+🎉 [**CultureScore**](https://arxiv.org/abs/2606.07311), on culture in video generation, accepted to **Findings of EMNLP 2026**!
