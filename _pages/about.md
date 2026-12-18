@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD Student &middot; Mila &ndash; Quebec AI Institute &amp; Université de Montréal
+subtitle: PhD Student &middot; Mila &ndash; Quebec AI Institute &amp; University of Montreal
 
 profile:
   align: right
@@ -22,7 +22,7 @@ Hi! I'm Shravan, a PhD student in computer science at **Mila** and the **Univers
 My research is centered on building AI agents that are **capable**, **proactive**, **personal**, and **pluralistic**. That means agents that understand and navigate the task and environment they operate in, the user they are helping, and the broader socio-cultural context they are deployed in. A common thread in my work is turning what models get wrong into benchmarks, datasets, and training signals that help fix it. This has led to three directions:
 
 <div class="research-card card-agents" markdown="1">
-**💻 Computer-Use Agents.** I built the [CUA-Suite](https://arxiv.org/abs/2603.24440), which includes the [UI-Vision](https://uivision.github.io/) benchmark, the [GroundCUA](https://huggingface.co/datasets/ServiceNow/GroundCUA) dataset, the [GroundNext](https://huggingface.co/ServiceNow/GroundNext-7B-V0) models, and [VideoCUA](https://arxiv.org/abs/2603.24440), downloaded over 500k times. I also co-led [EnterpriseOps-Gym](https://arxiv.org/abs/2603.13594), and I am now working on proactive, personalized agents that learn from how a person uses their computer and step in to help at the right moment.
+**💻 Computer-Use Agents.** I built the [CUA-Suite](https://arxiv.org/abs/2603.24440), which includes the [UI-Vision](https://uivision.github.io/) benchmark, the [GroundCUA](https://huggingface.co/datasets/ServiceNow/GroundCUA) dataset, the [GroundNext](https://huggingface.co/ServiceNow/GroundNext-7B-V0) models, and [VideoCUA](https://arxiv.org/abs/2603.24440), downloaded over 500k times. I also co-led [EnterpriseOps-Gym](https://arxiv.org/abs/2603.13594). I am now working on proactive, personalized agents that learn from how a person uses their computer and step in to help at the right moment.
 </div>
 
 <div class="research-card card-culture" markdown="1">

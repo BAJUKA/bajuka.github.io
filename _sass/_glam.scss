@@ -80,7 +80,25 @@ a {
   box-shadow: none;
   transition: background-color .3s ease;
 
-  .navbar-brand { color: var(--global-heading-color); }
+  .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    color: var(--global-heading-color);
+    font-weight: 600 !important;
+    font-size: 1.05rem;
+    letter-spacing: -.01em;
+  }
+
+  // Small round photo next to the name on inner pages
+  .navbar-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+    box-shadow: 0 0 0 1px var(--global-divider-color);
+  }
 
   .navbar-nav .nav-item .nav-link {
     font-size: .92rem;
@@ -128,6 +146,26 @@ progress::-moz-progress-bar     { background-color: var(--global-theme-color); }
 }
 
 .bio p { margin-bottom: .95rem; }
+
+// Contact row sits right under the tagline
+.post-header .subtitle { margin-bottom: .7rem; }
+.post-header .hero-links { margin: 0 0 1.9rem; }
+
+// Blog page title: dark, like other headings (orange stays for links)
+.header-bar h1 {
+  color: var(--global-heading-color);
+  font-weight: 700;
+  font-size: 3.6rem;
+  letter-spacing: -.03em;
+}
+
+.header-bar h2 {
+  color: var(--global-text-color-light);
+  font-weight: 400;
+  font-size: 1.2rem;
+  letter-spacing: 0;
+  margin-top: .4rem;
+}
 
 // Labelled contact row (Email · Scholar · Twitter · ...)
 .hero-links {

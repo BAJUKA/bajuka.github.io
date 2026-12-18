@@ -9,6 +9,9 @@ layout: default
            <span class="font-weight-bold-custom">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}
           </h1>
           {%- if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+          {%- if page.hero_links %}
+            {% include hero_links.html %}
+          {%- endif %}
         </header>
 
         <article>
@@ -39,11 +42,6 @@ layout: default
           <div class="clearfix bio">
             {{ content }}
           </div>
-
-          <!-- Contact & social links -->
-          {%- if page.hero_links %}
-            {% include hero_links.html %}
-          {%- endif %}
 
           <!-- News -->
           {% if page.news and site.announcements.enabled -%}

@@ -2,16 +2,14 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Shravan's Website # the website title (if blank, full name will be used instead)
+title: Shravan Nayak # the website title (if blank, full name will be used instead)
 first_name: Shravan
 middle_name:
 last_name: Nayak
 email: shravannayak.p@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Shravan Nayak is a PhD student at Mila and the University of Montreal working on culturally-aware, robust multimodal AI and computer-use agents.
-footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+footer_text: # left empty: the footer shows only "Last updated"
 keywords: Shravan Nayak, Mila, multimodal, vision-language models, computer-use agents, cultural AI  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
