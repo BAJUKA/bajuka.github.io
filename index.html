@@ -10,11 +10,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Shravan's Website</title>
+    <title>Shravan Nayak</title>
     <meta name="author" content="Shravan  Nayak">
-    <meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+    <meta name="description" content="Shravan Nayak is a PhD student at Mila and the University of Montreal working on culturally-aware, robust multimodal AI and computer-use agents.
 ">
-    <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website">
+    <meta name="keywords" content="Shravan Nayak, Mila, multimodal, vision-language models, computer-use agents, cultural AI">
 
 
     <!-- Bootstrap & MDB -->
@@ -27,7 +27,10 @@
     <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/all.min.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css" integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg=" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Material+Icons">
 
     <!-- Code Syntax Highlighting -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/github.css" media="" id="highlight_theme_light">
@@ -52,7 +55,7 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav ">
+  <body class="fixed-top-nav sticky-bottom-footer">
 
     <!-- Header -->
     <header>
@@ -86,8 +89,10 @@
               <li class="nav-item ">
                 <a class="nav-link" href="/publications/">Publications</a>
               </li>
-              <li class="nav-item ">
-                <a class="nav-link" href="/cv/">CV</a>
+
+              <!-- CV (opens the PDF directly) -->
+              <li class="nav-item">
+                <a class="nav-link" href="/assets/pdf/CV.pdf" target="_blank" rel="noopener">CV</a>
               </li>
 
               <!-- Toogle theme mode -->
@@ -120,7 +125,21 @@
           <h1 class="post-title">
            <span class="font-weight-bold-custom">Shravan</span>  Nayak
           </h1>
-          <p class="desc"></p>
+<p class="subtitle">PhD Student · Mila – Quebec AI Institute &amp; University of Montreal</p>
+            <p class="hero-links">
+  <a href="mailto:%73%68%72%61%76%61%6E%6E%61%79%61%6B.%70@%67%6D%61%69%6C.%63%6F%6D"><i class="fas fa-envelope"></i>Email</a>
+  <span class="sep">·</span>
+  <a href="https://scholar.google.com/citations?user=vT4f678AAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i>Scholar</a>
+  <span class="sep">·</span>
+  <a href="https://x.com/PShravannayak" target="_blank" rel="noopener"><i class="fab fa-twitter"></i>Twitter</a>
+  <span class="sep">·</span>
+  <a href="https://github.com/BAJUKA" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+  <span class="sep">·</span>
+  <a href="https://www.linkedin.com/in/shravannayak99" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i>LinkedIn</a>
+  <span class="sep">·</span>
+  <a href="/assets/pdf/CV.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i>CV</a>
+</p>
+
         </header>
 
         <article>
@@ -147,68 +166,235 @@
             </div>
           </div>
 
-          <div class="clearfix">
-            <p>Hi! I’m Shravan Nayak. I am a PhD student in computer science at <a href="https://mila.quebec/en/" rel="external nofollow noopener" target="_blank">Mila</a> and the <a href="https://www.umontreal.ca/en/" rel="external nofollow noopener" target="_blank">University of Montreal</a> supervised by Prof. Aishwarya Agrawal. My research focuses on <strong>building inclusive and robust multimodal systems</strong>. Currently, my work spans three areas:</p>
+          <div class="clearfix bio">
+            <p>Hi! I’m Shravan, a PhD student in computer science at <strong>Mila</strong> and the <strong>University of Montreal</strong>, advised by <strong>Prof. Aishwarya Agrawal</strong>. My research is funded by the <a href="https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program" rel="external nofollow noopener" target="_blank">NSERC Canada Graduate Research Scholarship</a>. Previously, I was a Research Intern at <a href="https://www.microsoft.com/en-us/research/lab/ai-frontiers/" rel="external nofollow noopener" target="_blank">Microsoft Research AI Frontiers</a> and a Visiting Researcher at <a href="https://www.servicenow.com/research/" rel="external nofollow noopener" target="_blank">ServiceNow Research</a>.</p>
 
-<div class="research-card card-culture">
-  <p><strong>Culture &amp; Alignment.</strong> I study how AI can recognize and adapt to diverse cultural perspectives. This includes benchmarking cultural understanding in VLMs (<a href="https://culturalvqa.org/" rel="external nofollow noopener" target="_blank">CulturalVQA</a>) and text-to-image models (<a href="https://culturalframes.github.io/" rel="external nofollow noopener" target="_blank">CulturalFrames</a>), studying pluralistic values and alignment in T2I models (<a href="https://arxiv.org/abs/2503.01894" rel="external nofollow noopener" target="_blank">LIVS</a>), and tracing value alignment shifts during LLM post-training (<a href="https://arxiv.org/abs/2510.26707" rel="external nofollow noopener" target="_blank">Value Drifts</a>).</p>
-</div>
+<p>My research is centered on building AI agents that are <strong>capable</strong>, <strong>proactive</strong>, <strong>personal</strong>, and <strong>pluralistic</strong>. That means agents that understand and navigate the task and environment they operate in, the user they are helping, and the broader socio-cultural context they are deployed in. A common thread in my work is turning what models get wrong into benchmarks, datasets, and training signals that help fix it. This has led to three directions:</p>
 
 <div class="research-card card-agents">
-  <p><strong>Agents.</strong> I created the <a href="https://arxiv.org/abs/2603.24440" rel="external nofollow noopener" target="_blank">CUA-Suite</a> for computer-use agents, which includes the <a href="https://uivision.github.io/" rel="external nofollow noopener" target="_blank">UI-Vision</a> benchmark, the <a href="https://huggingface.co/datasets/ServiceNow/GroundCUA" rel="external nofollow noopener" target="_blank">GroundCUA</a> dataset (downloaded over 150k times), the <a href="https://huggingface.co/ServiceNow/GroundNext-7B-V0" rel="external nofollow noopener" target="_blank">GroundNext</a> series of grounding models, and the <a href="https://arxiv.org/abs/2603.24440" rel="external nofollow noopener" target="_blank">VideoCUA</a> dataset. I am also interested in deploying agents for the enterprise (<a href="https://arxiv.org/abs/2603.13594" rel="external nofollow noopener" target="_blank">EnterpriseOps-Gym</a>).</p>
+  <p><strong>💻 Computer-Use Agents.</strong> I built the <a href="https://arxiv.org/abs/2603.24440" rel="external nofollow noopener" target="_blank">CUA-Suite</a>, which includes the <a href="https://uivision.github.io/" rel="external nofollow noopener" target="_blank">UI-Vision</a> benchmark, the <a href="https://huggingface.co/datasets/ServiceNow/GroundCUA" rel="external nofollow noopener" target="_blank">GroundCUA</a> dataset, the <a href="https://huggingface.co/ServiceNow/GroundNext-7B-V0" rel="external nofollow noopener" target="_blank">GroundNext</a> models, and <a href="https://arxiv.org/abs/2603.24440" rel="external nofollow noopener" target="_blank">VideoCUA</a>, together downloaded over 500k times. I also co-led <a href="https://arxiv.org/abs/2603.13594" rel="external nofollow noopener" target="_blank">EnterpriseOps-Gym</a>. I am now working on proactive, personalized agents that learn from how a person uses their computer and step in to help at the right moment.</p>
+</div>
+
+<div class="research-card card-culture">
+  <p><strong>🌍 Culture &amp; Pluralistic Alignment.</strong> I study how well models understand different cultures (<a href="https://culturalvqa.org/" rel="external nofollow noopener" target="_blank">CulturalVQA</a>, <a href="https://culturalframes.github.io/" rel="external nofollow noopener" target="_blank">CulturalFrames</a>, <a href="https://arxiv.org/abs/2606.07311" rel="external nofollow noopener" target="_blank">CultureScore</a>), how to align them with diverse communities (<a href="https://arxiv.org/abs/2503.01894" rel="external nofollow noopener" target="_blank">LIVS</a>), and how their values shift during post-training (<a href="https://arxiv.org/abs/2510.26707" rel="external nofollow noopener" target="_blank">Value Drifts</a>). I also organized the <a href="https://sites.google.com/view/vlms4all/about?authuser=0" rel="external nofollow noopener" target="_blank">VLMs-4-All</a> and <a href="https://sites.google.com/view/maps-cvpr/" rel="external nofollow noopener" target="_blank">MAPS</a> workshops at CVPR 2025 and 2026.</p>
 </div>
 
 <div class="research-card card-vlm">
-  <p><strong>Understanding &amp; Improving VLMs.</strong> I am curious about the inner workings of VLMs and how understanding them can help improve their robustness and reliability. I have worked on <a href="https://aclanthology.org/2024.findings-emnlp.990/" rel="external nofollow noopener" target="_blank">adversarial robustness in VLMs</a>, interpretablity of visual representations in LLMs (<a href="https://arxiv.org/abs/2602.00462" rel="external nofollow noopener" target="_blank">LatentLens</a>), and <a href="https://arxiv.org/abs/2604.04733" rel="external nofollow noopener" target="_blank">discovering failure modes in VLMs using RL</a>.</p>
+  <p><strong>🔍 Inside Vision-Language Models.</strong> I look at how VLMs work inside to make them more reliable, from interpreting their visual tokens (<a href="https://arxiv.org/abs/2602.00462" rel="external nofollow noopener" target="_blank">LatentLens</a>) to <a href="https://arxiv.org/abs/2604.04733" rel="external nofollow noopener" target="_blank">finding failure modes with RL</a> and <a href="https://aclanthology.org/2024.findings-emnlp.990/" rel="external nofollow noopener" target="_blank">improving adversarial robustness</a>.</p>
 </div>
 
-<p>In my free time, I love to cook and share my experiences on my <a href="/blog/">blog</a>. I also have a deep interest in history, culture, and archaeology. I find it fascinating to explore the diverse ways of life and the events that have shaped our world.</p>
+<p>Outside research, I love to cook 🍳 (and <a href="/blog/">blog</a> about it), and I’m fascinated by history, culture, and archaeology.</p>
+
+<p><strong>I’m always happy to chat</strong> about research, collaborations, or grad school at Mila. Feel free to reach out by email or DM me on Twitter!</p>
 
           </div>
 
           <!-- News -->
-          <h2><a href="/news/" style="color: inherit;">News</a></h2>          <div class="news">
-            <div class="table-responsive" style="max-height: 60vw">
-              <table class="table table-sm table-borderless">
+          <div class="section-header"><h2>Updates</h2></div>          <div class="news">
+            
+            <div class="news-scroll">
+              <ul class="news-feed">
               
-                <tr>
-                  <th scope="row">Jun 8, 2026</th>
-                  <td>
-                    Started as a Research Intern at <a href="https://www.microsoft.com/en-us/research/lab/ai-frontiers/" rel="external nofollow noopener" target="_blank">Microsoft Research AI Frontiers</a>.
+                <li class="news-item">
+                  <span class="news-date">Aug 2026</span>
+                  <div class="news-text">
+                    🎉 <a href="https://arxiv.org/abs/2606.07311" rel="external nofollow noopener" target="_blank"><strong>CultureScore</strong></a> got accepted to <strong>Findings of EMNLP 2026</strong>!
 
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">Jun 3, 2026</th>
-                  <td>
-                    Organising the <a href="https://sites.google.com/view/maps-cvpr/" rel="external nofollow noopener" target="_blank">Multimodal Alignment for a Pluralistic Society (MAPS)</a> Workshop at CVPR 2026. See you in Denver!
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jun 2026</span>
+                  <div class="news-text">
+                    💼 Started as a <strong>Research Intern</strong> at <a href="https://www.microsoft.com/en-us/research/lab/ai-frontiers/" rel="external nofollow noopener" target="_blank">Microsoft Research AI Frontiers</a>, working on proactive, personalized agents.
 
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">May 2, 2026</th>
-                  <td>
-                    🎉 <a href="https://arxiv.org/abs/2603.13594" rel="external nofollow noopener" target="_blank">EnterpriseOps-Gym</a> and <a href="https://arxiv.org/abs/2602.00462" rel="external nofollow noopener" target="_blank">LatentLens</a> accepted to ICML 2026.
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jun 2026</span>
+                  <div class="news-text">
+                    🎤 Co-organizing the <a href="https://sites.google.com/view/maps-cvpr/" rel="external nofollow noopener" target="_blank"><strong>Multimodal Alignment for a Pluralistic Society (MAPS)</strong></a> workshop at <strong>CVPR 2026</strong>. See you in Denver 🇺🇸!
 
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">Apr 4, 2026</th>
-                  <td>
-                    <a href="https://arxiv.org/abs/2512.14079" rel="external nofollow noopener" target="_blank">Grammar Search for Multi-Agent Systems</a> got accepted at ACL 2026.
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">May 2026</span>
+                  <div class="news-text">
+                    ✨ Awarded the <a href="https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program" rel="external nofollow noopener" target="_blank"><strong>NSERC Canada Graduate Research Scholarship</strong></a> and the <strong>FRQNT Doctoral Research Scholarship</strong>! I accepted the NSERC award and declined FRQNT.
 
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">Mar 1, 2026</th>
-                  <td>
-                    Four papers accepted to ICLR 2026 Workshops. <a href="https://arxiv.org/abs/2602.00462" rel="external nofollow noopener" target="_blank">LatentLens</a> at the Re-Align Workshop, <a href="https://arxiv.org/abs/2603.24440" rel="external nofollow noopener" target="_blank">CUA-Suite</a> and <a href="https://arxiv.org/abs/2603.13594" rel="external nofollow noopener" target="_blank">EnterpriseOps-Gym</a> at the LLA Workshop, and <a href="https://arxiv.org/abs/2510.26707" rel="external nofollow noopener" target="_blank">Value Drifts</a> at the CAO Workshop.
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">May 2026</span>
+                  <div class="news-text">
+                    🎉 <a href="https://arxiv.org/abs/2603.13594" rel="external nofollow noopener" target="_blank"><strong>EnterpriseOps-Gym</strong></a> and <a href="https://arxiv.org/abs/2602.00462" rel="external nofollow noopener" target="_blank"><strong>LatentLens</strong></a> accepted to <strong>ICML 2026</strong>!
 
-                  </td>
-                </tr>
-              </table>
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Apr 2026</span>
+                  <div class="news-text">
+                    🎉 <a href="https://arxiv.org/abs/2512.14079" rel="external nofollow noopener" target="_blank"><strong>Grammar Search for Multi-Agent Systems</strong></a> accepted to <strong>ACL 2026</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Mar 2026</span>
+                  <div class="news-text">
+                    📄 <strong>Four papers at ICLR 2026 workshops:</strong> <a href="https://arxiv.org/abs/2602.00462" rel="external nofollow noopener" target="_blank">LatentLens</a> (Re-Align), <a href="https://arxiv.org/abs/2603.24440" rel="external nofollow noopener" target="_blank">CUA-Suite</a> and <a href="https://arxiv.org/abs/2603.13594" rel="external nofollow noopener" target="_blank">EnterpriseOps-Gym</a> (LLA), and <a href="https://arxiv.org/abs/2510.26707" rel="external nofollow noopener" target="_blank">Value Drifts</a> (CAO).
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jan 2026</span>
+                  <div class="news-text">
+                    🎉 <a href="https://arxiv.org/abs/2511.07332" rel="external nofollow noopener" target="_blank"><strong>Grounding Computer Use Agents on Human Demonstrations</strong></a> (GroundCUA) accepted to <strong>ICLR 2026</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Sep 2025</span>
+                  <div class="news-text">
+                    🎉 <a href="https://culturalframes.github.io/" rel="external nofollow noopener" target="_blank"><strong>CulturalFrames</strong></a> accepted to <strong>Findings of EMNLP 2025</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Sep 2025</span>
+                  <div class="news-text">
+                    🎓 <strong>Fast-tracked to the PhD</strong> at Mila and the University of Montreal! 🎉
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jun 2025</span>
+                  <div class="news-text">
+                    🎤 Heading to Nashville 🇺🇸 for <strong>CVPR 2025</strong> to co-organize the <a href="https://sites.google.com/view/vlms4all/about?authuser=0" rel="external nofollow noopener" target="_blank"><strong>VLMs-4-All workshop</strong></a>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">May 2025</span>
+                  <div class="news-text">
+                    🎉 <strong>Two papers at ICML 2025!</strong> <a href="https://uivision.github.io/" rel="external nofollow noopener" target="_blank">UI-Vision</a>, a desktop-centric GUI benchmark, and <a href="https://mid-space.one/" rel="external nofollow noopener" target="_blank">LIVS</a>, a pluralistic alignment dataset for inclusive public spaces. See you in Vancouver 🇨🇦!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Mar 2025</span>
+                  <div class="news-text">
+                    ✨ Awarded the <strong>Mila EDI in Research Scholarship</strong> for my research on cultural understanding in AI systems!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Feb 2025</span>
+                  <div class="news-text">
+                    ✨ Awarded the <strong>ESP AI Scholarship</strong> by the University of Montreal.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jan 2025</span>
+                  <div class="news-text">
+                    🎉 <a href="https://arxiv.org/abs/2412.04626" rel="external nofollow noopener" target="_blank"><strong>BigDocs</strong></a>, an open and permissively-licensed dataset for training multimodal models on document and code tasks, accepted to <strong>ICLR 2025</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Nov 2024</span>
+                  <div class="news-text">
+                    🎤 <strong>MID-Space</strong> selected for an <strong>oral</strong> at the NeurIPS 2024 <a href="https://pluralistic-alignment.github.io/" rel="external nofollow noopener" target="_blank">Pluralistic Alignment Workshop</a>, and <strong>BigDocs</strong> accepted to the <a href="https://asu-apg.github.io/rbfm/" rel="external nofollow noopener" target="_blank">RBFM Workshop</a> at NeurIPS 2024.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Sep 2024</span>
+                  <div class="news-text">
+                    🎉 <strong>Two papers at EMNLP 2024!</strong> <a href="https://arxiv.org/abs/2407.10920" rel="external nofollow noopener" target="_blank">Benchmarking Vision Language Models for Cultural Understanding</a> (Main) and <a href="https://aclanthology.org/2024.findings-emnlp.990.pdf" rel="external nofollow noopener" target="_blank">Improving Adversarial Robustness in Vision-Language Models with Architecture and Prompt Design</a> (Findings). See you in Miami 🇺🇸!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Aug 2024</span>
+                  <div class="news-text">
+                    💼 Joined <strong>ServiceNow Research</strong> as a Visiting Researcher, building the next generation of foundation models and datasets for document, web and GUI understanding.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jun 2024</span>
+                  <div class="news-text">
+                    📄 <a href="https://openreview.net/pdf?id=fdanH5luEd" rel="external nofollow noopener" target="_blank"><strong>Towards Adversarially Robust Vision-Language Models</strong></a> accepted to the <a href="https://icml-tifa.github.io/" rel="external nofollow noopener" target="_blank">TIFA</a> and <a href="https://icml-nextgenaisafety.github.io/" rel="external nofollow noopener" target="_blank">NextGenAISafety</a> workshops at <strong>ICML 2024</strong>.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">May 2024</span>
+                  <div class="news-text">
+                    📄 <strong>CulturalVQA: Benchmarking Vision Language Models for Cultural Knowledge</strong> accepted to the <a href="https://computer-vision-in-the-wild.github.io/cvpr-2024/" rel="external nofollow noopener" target="_blank">Computer Vision in the Wild</a> workshop at <strong>CVPR 2024</strong>.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Apr 2024</span>
+                  <div class="news-text">
+                    💼 Started as an <strong>Applied Science Intern</strong> at <a href="https://mila.quebec/en/industry-services" rel="external nofollow noopener" target="_blank">AMLRT Mila</a>, working on diffusion model alignment!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Mar 2024</span>
+                  <div class="news-text">
+                    ✨ Awarded the <strong>UdeM Excellence Scholarship</strong> by the University of Montreal.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Apr 2023</span>
+                  <div class="news-text">
+                    🎓 Admitted to master’s programs at <a href="https://miis.cs.cmu.edu/" rel="external nofollow noopener" target="_blank">CMU</a>, <a href="https://mila.quebec/en/" rel="external nofollow noopener" target="_blank">Mila</a>, <a href="https://www.cs.columbia.edu/" rel="external nofollow noopener" target="_blank">Columbia</a> and <a href="https://www.cs.jhu.edu/academic-programs/graduate-studies/mse-programs/" rel="external nofollow noopener" target="_blank">JHU</a>. Decided to join <strong>Mila</strong> for a fully funded research master’s with <a href="https://www.iro.umontreal.ca/~agrawal/" rel="external nofollow noopener" target="_blank">Prof. Aishwarya Agrawal</a>! 🇨🇦
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Mar 2023</span>
+                  <div class="news-text">
+                    📄 <a href="https://arxiv.org/abs/2306.01382" rel="external nofollow noopener" target="_blank"><strong>Leveraging Auxiliary Domain Parallel Data in Intermediate Task Fine-tuning for Low-resource Translation</strong></a> accepted to the PML4DC Workshop at <strong>ICLR 2023</strong>.
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jul 2022</span>
+                  <div class="news-text">
+                    🎉 <a href="https://dl.acm.org/doi/abs/10.1145/3536221.3556621" rel="external nofollow noopener" target="_blank"><strong>A Deep Dive Into Neural Synchrony Evaluation for Audio-Visual Translation</strong></a> accepted to <strong>ICMI 2022</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Apr 2022</span>
+                  <div class="news-text">
+                    🎉 <a href="http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.270.pdf" rel="external nofollow noopener" target="_blank"><strong>Merkel Podcast Corpus</strong></a>, a multimodal dataset compiled from 16 years of Angela Merkel’s weekly video podcasts, accepted to <strong>LREC 2022</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Feb 2022</span>
+                  <div class="news-text">
+                    🎉 <a href="https://aclanthology.org/2022.findings-acl.6.pdf" rel="external nofollow noopener" target="_blank"><strong>Pre-Trained Multilingual Sequence-to-Sequence Models: A Hope for Low-Resource Language Translation?</strong></a> accepted to <strong>Findings of ACL 2022</strong>!
+
+                  </div>
+                </li>
+                <li class="news-item">
+                  <span class="news-date">Jun 2021</span>
+                  <div class="news-text">
+                    💼 Started as a <strong>Software Development Engineer</strong> on the PowerPoint Mobile team at Microsoft IDC.
+
+                  </div>
+                </li>
+              </ul>
             </div>
           </div>
+
 
           <!-- Latest posts -->
           
@@ -217,25 +403,6 @@
           
 
           <!-- Social -->
-            <div class="social">
-              <div class="contact-icons">
-                <a href="mailto:%73%68%72%61%76%61%6E%6E%61%79%61%6B.%70@%67%6D%61%69%6C.%63%6F%6D" title="email"><i class="fas fa-envelope"></i></a>
-            <a href="https://scholar.google.com/citations?user=vT4f678AAAAJ" title="Google Scholar" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a>
-            <a href="https://www.semanticscholar.org/author/1643649777" title="Semantic Scholar" rel="external nofollow noopener" target="_blank"><i class="ai ai-semantic-scholar"></i></a>
-            <a href="https://github.com/BAJUKA" title="GitHub" rel="external nofollow noopener" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/shravannayak99" title="LinkedIn" rel="external nofollow noopener" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://twitter.com/PShravannayak" title="Twitter" rel="external nofollow noopener" target="_blank"><i class="fab fa-twitter"></i></a>
-            <a href="/feed.xml" title="RSS Feed"><i class="fas fa-rss-square"></i></a>
-            
-
-              </div>
-
-              <div class="contact-note">
-                Feel free to email me any queries.
-
-              </div>
-
-            </div>
         </article>
 
 </div>
@@ -243,11 +410,9 @@
       
     </div>
 
-    <!-- Footer -->    
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        © Copyright 2026 Shravan  Nayak. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
-Last updated: November 02, 2026.
+    <!-- Footer -->    <footer class="sticky-bottom mt-5">
+      <div class="container">
+        Last updated: December 19, 2026.
       </div>
     </footer>
 

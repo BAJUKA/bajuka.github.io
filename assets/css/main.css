@@ -6,19 +6,25 @@
  * Themes
  ******************************************************************************/
 :root {
-  --global-bg-color: #ffffff;
+  --global-bg-color: #fffefc;
   --global-code-bg-color: rgba(181, 9, 172, 0.05);
-  --global-text-color: #000000;
-  --global-text-color-light: #828282;
-  --global-theme-color: #B509AC;
-  --global-hover-color: #B509AC;
+  --global-text-color: #34302c;
+  --global-text-color-light: #79736d;
+  --global-heading-color: #161412;
+  --global-theme-color: #b5470b;
+  --global-hover-color: #8a3608;
   --global-hover-text-color: #ffffff;
-  --global-footer-bg-color: #1C1C1D;
-  --global-footer-text-color: #e8e8e8;
-  --global-footer-link-color: #ffffff;
+  --global-footer-bg-color: #fffefc;
+  --global-footer-text-color: #79736d;
+  --global-footer-link-color: #b5470b;
   --global-distill-app-color: #828282;
-  --global-divider-color: rgba(0,0,0,.1);
+  --global-divider-color: #e9e5e0;
   --global-card-bg-color: #ffffff;
+  --global-badge-bg: #f1eeea;
+  --global-badge-text: #4a4541;
+  --global-nav-bg: rgba(255, 254, 252, 0.88);
+  --global-scrollbar-thumb: #d6d1cb;
+  --global-link-underline: rgba(181, 71, 11, 0.32);
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
   --global-tip-block-text: #215d42;
@@ -48,19 +54,25 @@
 }
 
 html[data-theme=dark] {
-  --global-bg-color: #1C1C1D;
+  --global-bg-color: #171615;
   --global-code-bg-color: #2c3237;
-  --global-text-color: #e8e8e8;
-  --global-text-color-light: #e8e8e8;
-  --global-theme-color: #2698BA;
-  --global-hover-color: #2698BA;
-  --global-hover-text-color: #ffffff;
-  --global-footer-bg-color: #e8e8e8;
-  --global-footer-text-color: #1C1C1D;
-  --global-footer-link-color: #000000;
+  --global-text-color: #cdc8c2;
+  --global-text-color-light: #8f8982;
+  --global-heading-color: #f5f2ee;
+  --global-theme-color: #f0a070;
+  --global-hover-color: #f7c4a0;
+  --global-hover-text-color: #171615;
+  --global-footer-bg-color: #171615;
+  --global-footer-text-color: #8f8982;
+  --global-footer-link-color: #f0a070;
   --global-distill-app-color: #e8e8e8;
-  --global-divider-color: #424246;
-  --global-card-bg-color: #212529;
+  --global-divider-color: #2f2d2a;
+  --global-card-bg-color: #1f1e1c;
+  --global-badge-bg: #292724;
+  --global-badge-text: #d6d1cb;
+  --global-nav-bg: rgba(23, 22, 21, 0.88);
+  --global-scrollbar-thumb: #3d3a36;
+  --global-link-underline: rgba(240, 160, 112, 0.4);
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
   --global-tip-block-text: #215d42;
@@ -1172,6 +1184,362 @@ d-appendix a:hover, d-appendix a.footnote-backlink:hover {
   d-article d-contents nav {
     grid-column: none;
   }
+}
+/*******************************************************************************
+ * Glam layer: Inter typography, warm neutral palette, frosted navbar,
+ * labelled contact row, two-column updates feed.
+ * Loaded last (see assets/css/main.scss), so it overrides the base theme.
+ * Colors come from the CSS variables in _themes.scss (light + dark).
+ ******************************************************************************/
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--global-text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar, .btn, .badge, .title, button, input {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--global-heading-color);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+b, strong {
+  color: var(--global-heading-color);
+  font-weight: 600;
+}
+
+a {
+  color: var(--global-theme-color);
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+a:hover {
+  color: var(--global-hover-color);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bio a, .news-text a, .post-description a {
+  text-decoration: underline;
+  text-decoration-color: var(--global-link-underline);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.bio a:hover, .news-text a:hover, .post-description a:hover {
+  text-decoration-color: currentColor;
+}
+
+.bio .research-card a {
+  text-decoration-color: transparent;
+}
+.bio .research-card a:hover {
+  text-decoration-color: currentColor;
+}
+
+a strong, a b {
+  color: inherit;
+}
+
+::selection {
+  background: var(--global-badge-bg);
+  color: var(--global-badge-text);
+}
+
+.navbar.navbar-light {
+  background-color: var(--global-nav-bg) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--global-divider-color);
+  box-shadow: none;
+  transition: background-color 0.3s ease;
+}
+.navbar.navbar-light .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--global-heading-color);
+  font-weight: 600 !important;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+.navbar.navbar-light .navbar-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+  box-shadow: 0 0 0 1px var(--global-divider-color);
+}
+.navbar.navbar-light .navbar-nav .nav-item .nav-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--global-text-color);
+}
+.navbar.navbar-light .navbar-nav .nav-item .nav-link:hover {
+  color: var(--global-heading-color);
+  text-decoration: none;
+}
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  color: var(--global-heading-color);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--global-theme-color);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+progress::-webkit-progress-value {
+  background-color: var(--global-theme-color);
+}
+
+progress::-moz-progress-bar {
+  background-color: var(--global-theme-color);
+}
+
+.post-header .post-title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--global-heading-color);
+  margin-bottom: 0.2rem;
+}
+.post-header .post-title span.font-weight-bold-custom {
+  font-weight: 700;
+  color: var(--global-heading-color);
+}
+
+.subtitle {
+  font-size: 0.98rem;
+  color: var(--global-text-color-light);
+  margin: 0.2rem 0 1.4rem;
+}
+
+.profile img {
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px -14px rgba(30, 25, 20, 0.35) !important;
+}
+
+.bio p {
+  margin-bottom: 0.95rem;
+}
+
+.post-header .subtitle {
+  margin-bottom: 0.7rem;
+}
+
+.post-header .hero-links {
+  margin: 0 0 1.9rem;
+}
+
+.header-bar h1 {
+  color: var(--global-heading-color);
+  font-weight: 700;
+  font-size: 3.6rem;
+  letter-spacing: -0.03em;
+}
+
+.header-bar h2 {
+  color: var(--global-text-color-light);
+  font-weight: 400;
+  font-size: 1.2rem;
+  letter-spacing: 0;
+  margin-top: 0.4rem;
+}
+
+.hero-links {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  margin: 1.4rem 0 0.5rem;
+  font-size: 0.92rem;
+}
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: var(--global-text-color);
+  font-weight: 500;
+}
+.hero-links a:hover {
+  color: var(--global-heading-color);
+  text-decoration: none;
+}
+.hero-links a:hover i {
+  color: var(--global-theme-color);
+}
+.hero-links a i {
+  color: var(--global-text-color-light);
+  transition: color 0.2s ease;
+  font-size: 1rem;
+  width: 1.05em;
+  text-align: center;
+}
+.hero-links .sep {
+  color: var(--global-divider-color);
+  user-select: none;
+}
+
+.research-card {
+  border-left: 2px solid var(--global-divider-color);
+  border-radius: 0;
+  background: transparent;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  margin: 0 0 1.1rem;
+  font-size: 0.97rem;
+}
+.research-card p:last-child {
+  margin-bottom: 0;
+}
+.research-card p strong:first-child {
+  color: var(--global-heading-color);
+  font-weight: 600;
+}
+.research-card.card-culture, .research-card.card-agents, .research-card.card-vlm {
+  border-color: var(--global-divider-color);
+  background-color: transparent;
+}
+.research-card.card-culture p strong:first-child, .research-card.card-agents p strong:first-child, .research-card.card-vlm p strong:first-child {
+  color: var(--global-heading-color);
+}
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 2.6rem 0 0.9rem;
+}
+.section-header h2 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+.section-header .view-all {
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+.section-header .view-all:hover {
+  text-decoration: none;
+}
+
+.news .news-feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+}
+
+.news .news-item {
+  display: contents;
+}
+
+.news .news-item > * {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.news .news-item:last-child > * {
+  border-bottom: none;
+}
+
+.news .news-date {
+  font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.76rem;
+  color: var(--global-text-color-light);
+  padding-top: 0.78rem;
+  padding-right: 1rem;
+  white-space: nowrap;
+}
+
+.news .news-text {
+  font-size: 0.93rem;
+}
+
+.news-scroll {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 0.9rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--global-scrollbar-thumb) transparent;
+}
+.news-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.news-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.news-scroll::-webkit-scrollbar-thumb {
+  background: var(--global-scrollbar-thumb);
+  border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+  .news .news-feed {
+    grid-template-columns: 1fr;
+  }
+  .news .news-date {
+    padding-bottom: 0;
+    border-bottom: none !important;
+  }
+  .news .news-text {
+    padding-top: 0.1rem;
+  }
+}
+.publications ol.bibliography li {
+  border-radius: 12px;
+}
+.publications ol.bibliography li .abbr abbr.badge {
+  background-color: var(--global-badge-bg) !important;
+  color: var(--global-badge-text) !important;
+  font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 500;
+  font-size: 0.72rem;
+  border-radius: 999px;
+  padding: 0.35em 0.75em;
+  box-shadow: none;
+}
+.publications ol.bibliography li .abbr abbr.badge a {
+  color: var(--global-badge-text) !important;
+}
+.publications ol.bibliography li .title {
+  color: var(--global-heading-color);
+  font-weight: 600;
+}
+.publications ol.bibliography li .links .btn {
+  font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  text-transform: lowercase;
+  border-radius: 999px;
+  border-color: var(--global-divider-color);
+  color: var(--global-text-color);
+}
+.publications ol.bibliography li .links .btn:hover {
+  border-color: var(--global-theme-color);
+  color: var(--global-theme-color);
+  background: transparent;
+}
+
+footer.fixed-bottom,
+footer.sticky-bottom {
+  border-top: 1px solid var(--global-divider-color);
+  font-size: 0.8rem;
+  color: var(--global-footer-text-color);
+}
+
+footer.sticky-bottom {
+  margin-top: 4.5rem !important;
+  padding: 1.6rem 0 2.2rem;
+  background: transparent;
 }
 
 /*# sourceMappingURL=main.css.map */

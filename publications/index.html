@@ -10,11 +10,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Publications | Shravan's Website</title>
+    <title>Publications | Shravan Nayak</title>
     <meta name="author" content="Shravan  Nayak">
-    <meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+    <meta name="description" content="Shravan Nayak is a PhD student at Mila and the University of Montreal working on culturally-aware, robust multimodal AI and computer-use agents.
 ">
-    <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website">
+    <meta name="keywords" content="Shravan Nayak, Mila, multimodal, vision-language models, computer-use agents, cultural AI">
 
 
     <!-- Bootstrap & MDB -->
@@ -27,7 +27,10 @@
     <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/all.min.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css" integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg=" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Material+Icons">
 
     <!-- Code Syntax Highlighting -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/github.css" media="" id="highlight_theme_light">
@@ -52,7 +55,7 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav ">
+  <body class="fixed-top-nav sticky-bottom-footer">
 
     <!-- Header -->
     <header>
@@ -60,7 +63,8 @@
       <!-- Nav Bar -->
       <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
         <div class="container">
-          <a class="navbar-brand title font-weight-lighter" href="/">Shravan's Website</a>
+          <a class="navbar-brand title font-weight-lighter" href="/">
+            <img class="navbar-avatar" src="/assets/img/prof_pic.jpg" alt="" width="30" height="30">Shravan Nayak</a>
           <!-- Navbar Toggle -->
           <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="sr-only">Toggle navigation</span>
@@ -86,8 +90,10 @@
               <li class="nav-item active">
                 <a class="nav-link" href="/publications/">Publications<span class="sr-only">(current)</span></a>
               </li>
-              <li class="nav-item ">
-                <a class="nav-link" href="/cv/">CV</a>
+
+              <!-- CV (opens the PDF directly) -->
+              <li class="nav-item">
+                <a class="nav-link" href="/assets/pdf/CV.pdf" target="_blank" rel="noopener">CV</a>
               </li>
 
               <!-- Toogle theme mode -->
@@ -131,10 +137,9 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
 <div class="topic-filter" role="tablist">
   <span class="topic-filter-label">TOPIC:</span>
   <button type="button" class="topic-pill active" data-topic="all">All</button>
-  <button type="button" class="topic-pill" data-topic="culture-alignment">Culture &amp; Alignment</button>
-  <button type="button" class="topic-pill" data-topic="agents">Agents</button>
-  <button type="button" class="topic-pill" data-topic="interpretability">Interpretability</button>
-  <button type="button" class="topic-pill" data-topic="safety">AI Safety &amp; Robustness</button>
+  <button type="button" class="topic-pill" data-topic="agents">Computer-Use Agents</button>
+  <button type="button" class="topic-pill" data-topic="culture-alignment">Culture &amp; Pluralistic Alignment</button>
+  <button type="button" class="topic-pill" data-topic="vlm">Vision-Language Models</button>
   <button type="button" class="topic-pill" data-topic="multilinguality">Multilinguality &amp; Translation</button>
 </div>
 
@@ -324,7 +329,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
 </li>
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row" data-topic="interpretability">
+      <div class="row" data-topic="vlm">
         <div class="col-sm-2 abbr"><abbr class="badge">ICML</abbr></div>
 
         <!-- Entry bib key -->
@@ -385,7 +390,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
 </li>
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row" data-topic="safety">
+      <div class="row" data-topic="vlm">
         <div class="col-sm-2 abbr"><abbr class="badge" style="background-color:#999999"><a href="">Pre-print</a></abbr></div>
 
         <!-- Entry bib key -->
@@ -446,7 +451,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
 <li>
 <!-- _layouts/bib.html -->
       <div class="row" data-topic="culture-alignment">
-        <div class="col-sm-2 abbr"><abbr class="badge" style="background-color:#999999"><a href="">Pre-print</a></abbr></div>
+        <div class="col-sm-2 abbr"><abbr class="badge">EMNLP Findings</abbr></div>
 
         <!-- Entry bib key -->
         <div id="rani2026culturescore" class="col-sm-8">
@@ -475,7 +480,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
         
         
         <div class="periodical">
-          <em>In arxiv</em>, 2026
+          <em>In EMNLP Findings</em>, 2026
         </div>
         <div class="periodical">
           
@@ -498,6 +503,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
   <span class="na">title</span> <span class="p">=</span> <span class="s">{CultureScore: Evaluating Cultural Faithfulness in Video Generation Models}</span><span class="p">,</span>
   <span class="na">author</span> <span class="p">=</span> <span class="s">{Rani, Anku and Dai, Wei and Nayak, Shravan and Maes, Pattie and Kalayeh, Mahdi M. and Liang, Paul Pu}</span><span class="p">,</span>
   <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{EMNLP Findings}</span>
 <span class="p">}</span></code></pre></figure>
           </div>
         </div>
@@ -810,7 +816,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
 </li>
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row" data-topic="agents">
+      <div class="row" data-topic="vlm">
         <div class="col-sm-2 abbr"><abbr class="badge">ICLR</abbr></div>
 
         <!-- Entry bib key -->
@@ -934,7 +940,7 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
 </li>
 <li>
 <!-- _layouts/bib.html -->
-      <div class="row" data-topic="safety">
+      <div class="row" data-topic="vlm">
         <div class="col-sm-2 abbr"><abbr class="badge">EMNLP Findings</abbr></div>
 
         <!-- Entry bib key -->
@@ -1511,11 +1517,9 @@ An up-to-date list is available on <a href="https://scholar.google.com/citations
       
     </div>
 
-    <!-- Footer -->    
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        © Copyright 2026 Shravan  Nayak. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
-Last updated: November 02, 2026.
+    <!-- Footer -->    <footer class="sticky-bottom mt-5">
+      <div class="container">
+        Last updated: December 19, 2026.
       </div>
     </footer>
 
