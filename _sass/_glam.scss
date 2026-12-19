@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Glam layer: Inter typography, soft purple palette, frosted navbar,
+ * Glam layer: Inter typography, warm neutral palette, frosted navbar,
  * labelled contact row, two-column updates feed.
  * Loaded last (see assets/css/main.scss), so it overrides the base theme.
  * Colors come from the CSS variables in _themes.scss (light + dark).
@@ -56,6 +56,14 @@ a {
   text-decoration-color: var(--global-link-underline);
   text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
+
+  &:hover { text-decoration-color: currentColor; }
+}
+
+// The research cards are dense with paper names; color alone marks those
+// links, and the underline appears only on hover.
+.bio .research-card a {
+  text-decoration-color: transparent;
 
   &:hover { text-decoration-color: currentColor; }
 }
